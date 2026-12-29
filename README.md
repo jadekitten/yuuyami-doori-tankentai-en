@@ -1,4 +1,4 @@
-# Yuuyami Doori Tankentai (PS1): English v0.8 update
+# Yuuyami Doori Tankentai (PS1): English v0.9 update
 
 An update for the English fan translation of **Yuuyami Doori Tankentai** (夕闇通り探検隊, *Twilight Street Detective Club*; Spike, PlayStation, 1999, `SLPS-02274`).
 
@@ -20,10 +20,12 @@ This repository contains no disc image. You need your own copy of the Japanese d
 - **Results and ending screens:** redrawn in English.
 - **Credits:** both staff rolls are in English.
 - **Notebook date:** now in English, month first (`5/ 6 We 19:31`).
+- **Shadows (new in v0.9):** the shadows under the characters no longer turn into black bars.
+- **Clearer street map (new in v0.9):** the map you open with R1 has new white lettering with a black outline, and names no longer run into each other.
 - **Damaged labels:** several repaired, such as "Insert a memory card" and "Day 100".
 
 ## Applying the patch
-1. Download `YDT-EN-v0.8-update.zip` from [Releases](https://github.com/jadekitten/yuuyami-doori-tankentai-en/releases/latest) and unpack it.
+1. Download `YDT-EN-v0.9-update.zip` from [Releases](https://github.com/jadekitten/yuuyami-doori-tankentai-en/releases/latest) and unpack it.
 2. Download `YDT-EN-20261117.xdelta` from [Lukabratzee's releases](https://github.com/Lukabratzee/yuuyami-doori-tankentai-english-translation/releases) and put it in the same folder.
 
 **Easy way (Windows, from `.bin` or `.chd`):** put `xdelta3.exe` (and `chdman.exe` for a `.chd`) in the same folder and run this in PowerShell:
@@ -38,7 +40,7 @@ It checks each step and does not change your original.
 
 ```sh
 xdelta3 -d -s "Yuuyami Doori Tankentai (Japan).bin" YDT-EN-20261117.xdelta base.bin
-xdelta3 -d -s base.bin YDT-EN-v0.8-update.xdelta "Yuuyami Doori Tankentai (English v0.8).bin"
+xdelta3 -d -s base.bin YDT-EN-v0.9-update.xdelta "Yuuyami Doori Tankentai (English v0.9).bin"
 ```
 
 Keep the supplied `.cue` next to the finished `.bin` and open the `.cue`.
@@ -47,10 +49,10 @@ Keep the supplied `.cue` next to the finished `.bin` and open the `.cue`.
 |---|---|---|
 | Japanese disc (CRC32 `9d2b1afe`) | 723,656,304 | `4885915096181831537544cb5504a214b0590b50aecd1d02346576ade3e01789` |
 | After the first patch (CRC32 `ced9415c`) | 728,564,928 | `2aecd9b14655b3c3eb82179afec1aae8fa45c49ccf7a3734231e63b12b099ec6` |
-| Finished English v0.8 | 728,564,928 | `6b16374a3a25934f6650052f2e205798534829ab71d84434e7b18676d6bfc664` |
+| Finished English v0.9 | 728,564,928 | `b99c39f708837fc68503cba6a33ad34fe2847721b88f1cff5dc9c6df5787a0b9` |
 
 ## Known limits
-- **Not played through.** It was tested in an emulator from the start through the prologue to the first walking section, plus the town map and the notebook. The later game and a real console are untested.
+- **Not played through.** It was tested in an emulator from the start through the prologue to the first walking section, plus the R1 maps, the notebook (in v0.8) and the first school scenes, which were reached by skipping ahead. The later game and a real console are untested.
 - Not yet seen in the running game: the repaired choice prompts, the five re-timed scenes, the round street maps, the park sign, both staff rolls and the "Day 100" label.
 - Still Japanese: some text in the opening video, and writing that is part of photographs.
 - Staff names and the surnames use the most likely reading and may be wrong.
